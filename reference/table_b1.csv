@@ -1,0 +1,5 @@
+computation,rtol,atol,max_step
+fixed reference,2.5e-14,2e-16,0.0625
+fixed check,3e-12,3e-15,0.25
+rough reference,2.5e-13,2e-15,0.25/omega_N
+rough check,2e-11,2e-13,0.5/omega_N
